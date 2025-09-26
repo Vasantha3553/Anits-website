@@ -1,0 +1,175 @@
+/* img{
+    height: 250px;
+    width: 300px;
+    float: right;
+    border-radius: 10px;
+    margin-left:10px ;
+} */
+
+
+ 
+
+h2{
+    font-weight: 700;
+    color: navy
+        }
+    h2{
+  margin-left: 120px;
+}
+h3{
+     color: navy;
+     font-weight: 700;
+    }
+
+.images{
+    margin: 80px 130px;
+    text-align: justify;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.course{
+    margin: 110px 130px;
+    text-align: justify;
+    /* padding: 15px; */
+}
+.container{
+    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    margin: 50px 130px;
+    margin-bottom: 50px;
+}
+
+.card1{
+    border: none;
+    margin-left: 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    height: 170px;
+    transition: transform 0.5s ease;
+}
+.card1:hover{
+    transform: scale(1.03);
+
+}
+#ece{
+    height: 170px;
+}
+.card2{
+    margin-left: 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    height: 170px;
+    transition: transform 0.5s ease;
+}
+.card2:hover{
+    transform: scale(1.03);
+}
+#mech{
+    height: 194px;
+}
+.card3{
+    margin-left: 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    height: 194px;
+    transition: transform 0.5s ease;
+}
+.card3:hover{
+    transform: scale(1.03);
+}
+#civil{
+    
+    height: 170px;
+}
+.card4{
+    margin-left: 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    transition: transform 0.5s ease;
+}
+.card4:hover{
+    transform: scale(1.03);
+}
+.wholecards{
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+#eee{
+    
+    height: 165px;
+}
+#it{
+    height: 165px;
+}
+#ml{
+    height: 165px;
+}
+.row{
+    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    margin: 50px 130px;
+    margin-bottom: 50px;
+}
+#anits{
+    width: 600px;
+    justify-content: center;
+    border: solid navy 3px;
+    transition: transform 0.5s ease;
+
+}
+
+#anits:hover{
+    transform: scale(0.95);
+}
+.card-title{
+    font-family:Arial, Helvetica, sans-serif;
+    color: navy;
+    font-weight: 700;
+}
+.footer{
+    background-color: rgb(214, 229, 234);
+
+}
+h5{
+    color: navy;
+}
+#rgt{
+    padding-top: 80px;
+}
+.card{
+    transition: transform 0.5s ease-in;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+   
+
+
+
+}
+.card:hover{
+    transform: scale(1.03);
+}
+#nav1{
+    color: navy;
+    font-weight: 700;
+}
+#nav2{
+    color: navy;
+    font-weight: 700;
+}
+#nav3{
+    color: navy;
+    font-weight: 700;
+}
+#nav4{
+    color: navy;
+    font-weight: 700;
+}
+.navbar1{
+    margin-left: 110px;
+}
+
+.text-custom{
+    color: rgb(2, 2, 23);
+  }
